@@ -5,7 +5,7 @@ import type { StateMessage } from '../shared/messages.js'
 // States leave the server evenly, one for each step, but they arrive unevenly: a few together after a gap.
 // So the theater does not show the newest state. It shows the world as it was a short time ago, between two
 // states it already has, which lets it move every orb smoothly however the states arrived.
-export const lookBack = 60 // milliseconds behind the server that the theater shows. It should exceed the longest gap
+export const lookBack = 120 // milliseconds behind the server that the theater shows. It should exceed the longest gap
 const stepTime = 1000 * timeStep // milliseconds of game between one state and the next
 const stateCount = 50 // states kept, a second's worth
 const leadCount = 100 // arrivals over which the two clocks are compared, two seconds' worth
